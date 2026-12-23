@@ -22,7 +22,7 @@ def get_data(endpoint):
 
 DATA_DIR.mkdir(exist_ok=True)
 
-for name in ["laps", "drivers", "session_result"]:
+for name in ["laps", "drivers", "session_result", "stints"]:
     table = get_data(name)
     file_path = DATA_DIR / f"{name}.csv"
     table.to_csv(file_path, index=False)
